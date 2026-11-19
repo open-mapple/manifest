@@ -20,5 +20,5 @@
   <project name="mapple_assembler" path="mapple/assembler" groups="private,notdefault" />
   <project name="mapple_gpu_mali" path="mapple/gpu/mali" revision="ipados-18.7-xnu11215" groups="gpu" />
   <project name="mesa" path="external/mesa" remote="freedesktop" revision="refs/tags/mesa-26.2.6" clone-depth="1" groups="gpu" />
-  <project name="mapple_splitboot" path="mapple/splitboot" groups="splitboot,notdefault" />
+  <project name="mapple_splitboot" path="mapple/splitboot" remote="public" groups="splitboot,notdefault" />
 </manifest>
