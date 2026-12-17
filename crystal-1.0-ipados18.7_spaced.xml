@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <manifest>
-  <!-- Crystal 1.0 for the realme 8i: every project at the commit its signed MANIFEST names; SplitBoot at the one its installer is built from -->
+  <!-- Crystal 1.0 for the realme 8i: every project at the commit its signed MANIFEST names, the two MediaTek kernel repositories at their public commits without the modem drivers; SplitBoot at the one its installer is built from -->
   <!-- "." is the manifest's own host and org, so SSH and HTTPS clones both work -->
   <remote name="open-mapple" fetch="." />
   <remote name="freedesktop" fetch="https://gitlab.freedesktop.org/mesa/" />
@@ -11,8 +11,8 @@
   </project>
   <project name="mapple_vendor" path="vendor/mapple" revision="104c89d5cbd014dd00bcb7ad59aac3124a8c3c8c" upstream="ipados-18.7-xnu11215" />
   <project name="xnu_kernel_mapple" path="kernel/mapple" revision="bb2d9c45e083b5b67f7d1d3bfe9edcefdbd67ac3" upstream="ipados-18.7-xnu11215" />
-  <project name="xnu_kernel_mediatek-common" path="kernel/mediatek/common" revision="3408bf91dbda340e002a89c400efcc807f2100e4" upstream="ipados-18.7-xnu11215" />
-  <project name="xnu_kernel_mediatek_mt6781" path="kernel/mediatek/mt6781" revision="d35dc8c15372b999ee310e43811ab0b5739336fa" upstream="ipados-18.7-xnu11215" />
+  <project name="xnu_kernel_mediatek-common" path="kernel/mediatek/common" revision="8a360cc9465bb20793299f44b95d547b6e6157bb" upstream="ipados-18.7-xnu11215" />
+  <project name="xnu_kernel_mediatek_mt6781" path="kernel/mediatek/mt6781" revision="e4f1560918b8971de0532bc00cecd1991c791c71" upstream="ipados-18.7-xnu11215" />
   <project name="xnu_device_realme_spaced" path="device/realme/spaced" revision="be59d7632ced989bb69f1c8580e5c6893c8650e3" upstream="ipados-18.7-xnu11215" groups="device,spaced" />
   <project name="mapple_loader" path="mapple/loader" revision="50c455cc92d5ad932a4b148991ee242156a6a1a1" upstream="main" />
   <project name="mapple_userland" path="mapple/userland" revision="6786b0c71624bd12c5807adf9b0cf2500337c390" upstream="ipados-18.7-xnu11215" />
