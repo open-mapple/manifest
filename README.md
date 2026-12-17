@@ -7,7 +7,7 @@ it checks out every repository the build needs, at the right place in one tree.
 
 ```sh
 mkdir open-mapple && cd open-mapple
-repo init -u https://github.com/open-mapple/manifest -b main
+repo init -u https://github.com/open-mapple/manifest -b ipados-18.7-xnu11215
 repo sync
 ```
 
@@ -29,7 +29,8 @@ here (HTTPS or SSH).
 | --- | --- | --- |
 | `build/mapple` | mapple_build | `envsetup`, `lunch`, `mka`, the iOS download, image and zip packaging |
 | `vendor/mapple` | mapple_vendor | shared configuration (pinned downloads), credits |
-| `kernel/mediatek/common` | xnu_kernel_mediatek_common | XNU for MediaTek phones |
+| `kernel/mapple` | xnu_kernel_mapple | Apple's XNU with Open Mapple's changes |
+| `kernel/mediatek/common` | xnu_kernel_mediatek-common | XNU for MediaTek phones |
 | `kernel/mediatek/mt6781` | xnu_kernel_mediatek_mt6781 | the MT6781 layer of the kernel |
 | `device/realme/spaced` | xnu_device_realme_spaced | the realme 8i |
 | `mapple/loader` | mapple_loader | the boot loader, shim and boot menu |
