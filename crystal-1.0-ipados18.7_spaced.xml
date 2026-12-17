@@ -6,21 +6,21 @@
   <remote name="freedesktop" fetch="https://gitlab.freedesktop.org/mesa/" />
   <default remote="open-mapple" revision="ipados-18.7-xnu11215" sync-j="4" />
 
-  <project name="mapple_build" path="build/mapple" revision="3eb64b1b3def4c6123c40cd743f58471505da2fd" upstream="ipados-18.7-xnu11215">
+  <project name="mapple_build" path="build/mapple" revision="5623b0cebaff02fd2030dbcfad3c475012773a7c" upstream="ipados-18.7-xnu11215">
     <linkfile src="envsetup.sh" dest="build/envsetup.sh" />
   </project>
-  <project name="mapple_vendor" path="vendor/mapple" revision="104c89d5cbd014dd00bcb7ad59aac3124a8c3c8c" upstream="ipados-18.7-xnu11215" />
+  <project name="mapple_vendor" path="vendor/mapple" revision="e01222b9c0843e338db6e9c11b0a74f35e3ad6d0" upstream="ipados-18.7-xnu11215" />
   <project name="xnu_kernel_mapple" path="kernel/mapple" revision="bb2d9c45e083b5b67f7d1d3bfe9edcefdbd67ac3" upstream="ipados-18.7-xnu11215" />
-  <project name="xnu_kernel_mediatek-common" path="kernel/mediatek/common" revision="8a360cc9465bb20793299f44b95d547b6e6157bb" upstream="ipados-18.7-xnu11215" />
-  <project name="xnu_kernel_mediatek_mt6781" path="kernel/mediatek/mt6781" revision="e4f1560918b8971de0532bc00cecd1991c791c71" upstream="ipados-18.7-xnu11215" />
-  <project name="xnu_device_realme_spaced" path="device/realme/spaced" revision="be59d7632ced989bb69f1c8580e5c6893c8650e3" upstream="ipados-18.7-xnu11215" groups="device,spaced" />
-  <project name="mapple_loader" path="mapple/loader" revision="50c455cc92d5ad932a4b148991ee242156a6a1a1" upstream="main" />
+  <project name="xnu_kernel_mediatek-common" path="kernel/mediatek/common" revision="74405621e96a5d9177e72c484b3310d32fa1a61c" upstream="ipados-18.7-xnu11215" />
+  <project name="xnu_kernel_mediatek_mt6781" path="kernel/mediatek/mt6781" revision="d8ab83ddc666d475deb9e623f27929b46e2f92bf" upstream="ipados-18.7-xnu11215" />
+  <project name="xnu_device_realme_spaced" path="device/realme/spaced" revision="916dc3af6e89faf286ba944ec82b36e2f6526e8b" upstream="ipados-18.7-xnu11215" groups="device,spaced" />
+  <project name="mapple_loader" path="mapple/loader" revision="6aafe4179883e87d487175086f3541d36d32e8d0" upstream="main" />
   <project name="mapple_userland" path="mapple/userland" revision="6786b0c71624bd12c5807adf9b0cf2500337c390" upstream="ipados-18.7-xnu11215" />
-  <project name="mapple_manager" path="mapple/manager" revision="484f1568afe584e09ef2968262223086e93be83d" upstream="main" groups="private,notdefault" />
+  <project name="mapple_manager" path="mapple/manager" revision="c55e43261c47f1e77883804da14dfa572a5a50ce" upstream="main" groups="private,notdefault" />
   <project name="mapple_assembler" path="mapple/assembler" revision="9cb605e29079c2d2d296fcee20e4895044543b5a" upstream="main" groups="private,notdefault" />
   <project name="mapple_gpu_mali" path="mapple/gpu/mali" revision="107d418a6714757830b90aff29d0faa9687189d4" upstream="ipados-18.7-xnu11215" groups="gpu" />
   <project name="mesa" path="external/mesa" remote="freedesktop" revision="refs/tags/mesa-26.2.6" clone-depth="1" groups="gpu" />
   <project name="mapple_splitboot" path="mapple/splitboot" revision="aac4fdd936538675ed0d5ca091aef4da6f830580" upstream="main" groups="splitboot,notdefault" />
-  <project name="xnu_hardware_mediatek_telephony" path="hardware/mediatek/telephony" revision="767ad6c5425ee63d0aae931b2af8c28898ca67af" upstream="main" groups="private,cellular,notdefault" />
-  <project name="mapple_telephony" path="mapple/telephony" revision="d83750158e750cb2d964b3d61e6ab505968ac456" upstream="main" groups="private,cellular,notdefault" />
+  <project name="xnu_hardware_mediatek_telephony" path="hardware/mediatek/telephony" revision="3bddc88f0597c8eeb76386380ad4ed6e42dea062" upstream="main" groups="private,cellular,notdefault" />
+  <project name="mapple_telephony" path="mapple/telephony" revision="37b572e682f929c7fd5ea1c56ba22966d5670a02" upstream="main" groups="private,cellular,notdefault" />
 </manifest>
