@@ -6,17 +6,17 @@
   <remote name="freedesktop" fetch="https://gitlab.freedesktop.org/mesa/" />
   <default remote="open-mapple" revision="ipados-18.7-xnu11215" sync-j="4" />
 
-  <project name="mapple_build" path="build/mapple" revision="5623b0cebaff02fd2030dbcfad3c475012773a7c" upstream="ipados-18.7-xnu11215">
+  <project name="mapple_build" path="build/mapple" revision="a190c5f0427d05ea3f6df7d4b552681415fb2dd0" upstream="ipados-18.7-xnu11215">
     <linkfile src="envsetup.sh" dest="build/envsetup.sh" />
   </project>
-  <project name="mapple_vendor" path="vendor/mapple" revision="e01222b9c0843e338db6e9c11b0a74f35e3ad6d0" upstream="ipados-18.7-xnu11215" />
+  <project name="mapple_vendor" path="vendor/mapple" revision="623ca094360cf0699eef570783ac29b56a8649a7" upstream="ipados-18.7-xnu11215" />
   <project name="xnu_kernel_mapple" path="kernel/mapple" revision="bb2d9c45e083b5b67f7d1d3bfe9edcefdbd67ac3" upstream="ipados-18.7-xnu11215" />
   <project name="xnu_kernel_mediatek-common" path="kernel/mediatek/common" revision="74405621e96a5d9177e72c484b3310d32fa1a61c" upstream="ipados-18.7-xnu11215" />
   <project name="xnu_kernel_mediatek_mt6781" path="kernel/mediatek/mt6781" revision="d8ab83ddc666d475deb9e623f27929b46e2f92bf" upstream="ipados-18.7-xnu11215" />
   <project name="xnu_device_realme_spaced" path="device/realme/spaced" revision="916dc3af6e89faf286ba944ec82b36e2f6526e8b" upstream="ipados-18.7-xnu11215" groups="device,spaced" />
   <project name="mapple_loader" path="mapple/loader" revision="6aafe4179883e87d487175086f3541d36d32e8d0" upstream="main" />
   <project name="mapple_userland" path="mapple/userland" revision="6786b0c71624bd12c5807adf9b0cf2500337c390" upstream="ipados-18.7-xnu11215" />
-  <project name="mapple_manager" path="mapple/manager" revision="c55e43261c47f1e77883804da14dfa572a5a50ce" upstream="main" groups="private,notdefault" />
+  <project name="mapple_manager" path="mapple/manager" revision="1f68d77ae11ee1db28305b476c3e683e22cdf0b0" upstream="main" groups="private,notdefault" />
   <project name="mapple_assembler" path="mapple/assembler" revision="9cb605e29079c2d2d296fcee20e4895044543b5a" upstream="main" groups="private,notdefault" />
   <project name="mapple_gpu_mali" path="mapple/gpu/mali" revision="107d418a6714757830b90aff29d0faa9687189d4" upstream="ipados-18.7-xnu11215" groups="gpu" />
   <project name="mesa" path="external/mesa" remote="freedesktop" revision="refs/tags/mesa-26.2.6" clone-depth="1" groups="gpu" />
